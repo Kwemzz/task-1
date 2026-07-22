@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/style.css">
+    <title>ScorePredict - Get an accurate prediction of your score</title>
+</head>
+<body>
+    <div class="everything">
+        <nav>
+            <div class="leftnav">
+                <a href="#">
+                    <img src="../static/logo.png" alt="" class="logo">
+                </a>
+            </div>
+
+            <ul class="mainnav">
+                <li class="tab"><a href="#" class="tab active">Home</a></li>
+                <li class="tab"><a href="">About</a></li>
+                <li class="tab"><a href="">How It Works</a></li>
+                <li class="tab"><a href="">Model Info</a></li>
+                <li class="tab"><a href="">Contact</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+        <main>
+            <h2>Predict Your <span>Score</span></h2>
+            <p id="enter">Enter your details below <br>and our machine learning model will predict your expected score</p>
+            <div class="maindivs">
+                <div class="leftdiv">
+                    
+                    <div class="form">
+                        <h3>Student's details</h3>
+                        <p id="fill">Fill in the information below</p>
+
+                        <form action="/predict" method="POST" id="predictionForm">
+                            <h4>Hours studied per week</h4>
+                            <input type="number" class="hours" id="hours" name="hours" required>
+                            <br><br>
+
+                            <h4>Attendance score(out of 100)</h4>
+                            <input type="number" class="att" id="att" name="att" required>
+                            <br><br>
+
+                            <h4>Access to resources (1 for low and 3 for high access)</h4>
+                            <div class="access">
+                                <input type="radio" name="access" id="radio-access-1" value="1">
+                                <label for="radio-access-1">1</label>
+                                <input type="radio" name="access" id="radio-access-2" value="2">
+                                <label for="radio-access-2">2</label>
+                                <input type="radio" name="access" id="radio-access-3" value="3">
+                                <label for="radio-access-3">3</label>
+                            </div>
+                            <br><br>
+
+                            <h4>How many hours do you sleep on an average?</h4>
+                            <input type="number" class="sleep" id="sleep" name="sleep" required>
+                            <br><br>
+
+                            <h4>Last semester's score(over 100)</h4>
+                            <input type="number" class="score" id="score" name="score" required>
+                            <br><br>
+
+                            <h4>Teacher quality (1 for poor and 3 for good)</h4>
+                            <div class="teacher">
+                                <input type="radio" name="teacher" id="radio-teacher-1" value="1">
+                                <label for="radio-teacher-1">1</label>
+                                <input type="radio" name="teacher" id="radio-teacher-2" value="2" >
+                                <label for="radio-teacher-2">2</label>
+                                <input type="radio" name="teacher" id="radio-teacher-3" value="3">
+                                <label for="radio-teacher-3">3</label>
+                            </div>
+                            <br><br>
+                            
+                            <button class="submit" type="submit">Predict Score</button><br><br>
+                            
+                        </form>
+                    </div>
+                </div>
+
+                <div class="rightdiv" id="rightdiv">
+                    <h3 id="head">Prediction Result</h3>
+                    <hr>
+
+                    <div class="scorediv">
+                        <div class="score">
+                            <h1 id="predictedScore"></h1>
+                        </div>
+                    </div>
+
+                    <div class="inputs">
+                        <div class="boxes">
+                            <h3 id="hoursOutput"></h3>
+                            <p>Hours studied per week</p>
+                        </div>
+
+                        <div class="boxes">
+                            <h3 id="attendanceOutput"></h3>
+                            <p>Attendance score out of 100</p>
+                        </div>
+
+                        <div class="boxes">
+                            <h3 id="sleepOutput"></h3>
+                            <p>Hours of sleep</p>
+                        </div>
+
+                        <div class="boxes">
+                            <h3 id="scoreOutput"></h3>
+                            <p>Previous score out of 100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../static/script.js"></script>
+</body>
+</html>

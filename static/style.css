@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+body{
+    background-color: #0B1220;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+}
+
+.logo{
+    height: 60px;
+    width: 150px;
+}
+
+.mainnav{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+li a{
+    text-decoration: none;
+    color: #CBD5E1;
+    padding: 0 12px;
+    padding-bottom: 20px;
+}
+
+li a:hover{
+    border-bottom:2px solid #22C55E;
+}
+
+.active{
+    color: #22C55E;
+    border-bottom: 2px solid #22C55E;
+}
+
+hr{
+    color: #334155;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    justify-content: center;
+    align-items: center;
+    color: #94A3B8;
+    padding: 20px 0px;
+}
+
+h2{
+    color: #F8FAFC;
+}
+
+span{
+    color: #4ADE80;
+}
+
+.form{
+    border: 1px solid #334155;
+    background-color: #111827;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    width: 500px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+.maindivs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rightdiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.boxes{
+    display: flex;
+    flex-direction: column;
+    max-width: 100px;
+    background-color: #1A2438;
+    border: 1px solid #334155;
+    padding: 10px;
+}
+
+#hoursOutput, #attendanceOutput, #sleepOutput, #scoreOutput{
+    font-size: 26px;
+}
+
+#head{
+    font-size: 22px;
+}
+
+.rightdiv{
+    display: none;
+}
+
+h3{
+    color: #22C55E;
+}
+
+#fill{
+    margin-bottom: 20px;
+}
+
+h4{
+    color: #F8FAFC;
+    font-weight: normal;
+    padding-top: 7px;
+    padding-bottom: 4px;
+}
+
+.submit{
+    background-color: #22C55E;
+    color: #F8FAFC;
+    align-self: center;
+    padding: 8px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit:hover{
+    transform: translateY(1.3px);
+}
+#enter{
+    margin-top: 10px;
+}
+
+.hours, .att, .sleep, .score{
+    width: 100%;
+    height: 25px;
+    border: 1px solid #334155;
+    background-color: #1A2438;
+}
+
+.access, .teacher{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+input[type="number"]{
+    color:#F8FAFC;
+    padding-left: 10px;
+}
+
+input[type="radio"]{
+    accent-color: #22C55E;
+ }
