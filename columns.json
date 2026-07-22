@@ -1,1 +1,1 @@
-{"data_columns": ["hours_studied", "attendance", "access_to_resources", "sleep_hours", "previous_scores", "motivation_level", "tutoring_sessions", "teacher_quality", "school_type", "peer_influence", "learning_disabilities"]}
+{"data_columns": ["hours_studied", "attendance", "access_to_resources", "sleep_hours", "previous_scores", "teacher_quality"]}

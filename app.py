@@ -30,7 +30,7 @@ def predict():
                                  teacher]])
 
     return jsonify({
-        "prediction": round(prediction[0],2)
+        "prediction": round(float(prediction[0]),2)
     })
 
 if __name__ == '__main__':

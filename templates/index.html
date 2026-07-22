@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../static/style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <title>ScorePredict - Get an accurate prediction of your score</title>
 </head>
 <body>
@@ -11,7 +11,7 @@
         <nav>
             <div class="leftnav">
                 <a href="#">
-                    <img src="../static/logo.png" alt="" class="logo">
+                    <img src="{{ url_for('static', filename='logo.png') }}" class="logo">
                 </a>
             </div>
 
@@ -55,7 +55,7 @@
                             </div>
                             <br><br>
 
-                            <h4>How many hours do you sleep on an average?</h4>
+                            <h4>How many hours do you sleep on a daily average?</h4>
                             <input type="number" class="sleep" id="sleep" name="sleep" required>
                             <br><br>
 
@@ -85,7 +85,7 @@
                     <hr>
 
                     <div class="scorediv">
-                        <div class="score">
+                        <div class="scores">
                             <h1 id="predictedScore"></h1>
                         </div>
                     </div>
@@ -116,6 +116,6 @@
         </main>
     </div>
 
-    <script src="../static/script.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 </html>

@@ -123,6 +123,14 @@ form{
     display: none;
 }
 
+.rightdiv.show{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 h3{
     color: #22C55E;
 }
@@ -175,4 +183,13 @@ input[type="number"]{
 
 input[type="radio"]{
     accent-color: #22C55E;
+ }
+
+ #predictedScore{
+    width: 100px;
+    height: 45px;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #334155;
+    background-color: #1A2438;
  }
